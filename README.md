@@ -28,7 +28,7 @@ Hold a thumbs up in front of your webcam for 1 second — the app detects your g
 ### Dependencies
 
 ```bash
-pip install opencv-python mediapipe
+pip install opencv-python mediapipe==0.10.14
 ```
 
 ---
@@ -45,7 +45,7 @@ cd thumbs-up-camera
 2. Install dependencies:
 
 ```bash
-pip install opencv-python mediapipe
+pip install opencv-python mediapipe==0.10.14
 ```
 
 3. Run the app:
